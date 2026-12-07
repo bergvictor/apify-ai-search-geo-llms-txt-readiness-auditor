@@ -1,0 +1,50 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "domain": { "type": "string" },
+      "url": { "type": "string" },
+      "ok": { "type": "boolean" },
+      "aiReadinessScore": { "type": "integer" },
+      "grade": { "type": "string" },
+      "hasLlmsTxt": { "type": "boolean" },
+      "hasLlmsFullTxt": { "type": "boolean" },
+      "llmsTxtLinks": { "type": "integer" },
+      "hasRobotsTxt": { "type": "boolean" },
+      "hasSitemapXml": { "type": "boolean" },
+      "sitemapUrlsFound": { "type": "integer" },
+      "aiBotsAllowed": { "type": "object" },
+      "blockedAiBots": { "type": "array", "items": { "type": "string" } },
+      "schemaTypes": { "type": "array", "items": { "type": "string" } },
+      "hasMetaDescription": { "type": "boolean" },
+      "hasOpenGraph": { "type": "boolean" },
+      "hasCanonical": { "type": "boolean" },
+      "visibleWordCount": { "type": "integer" },
+      "recommendations": { "type": "array", "items": { "type": "string" } },
+      "error": { "type": ["string", "null"] }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "AI Search (GEO) Readiness Audit",
+      "transformation": {
+        "fields": ["domain", "aiReadinessScore", "grade", "hasLlmsTxt", "hasSitemapXml", "blockedAiBots", "schemaTypes", "visibleWordCount", "recommendations"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "aiReadinessScore": { "label": "GEO Score", "format": "number" },
+          "grade": { "label": "Grade", "format": "text" },
+          "hasLlmsTxt": { "label": "llms.txt", "format": "boolean" },
+          "hasSitemapXml": { "label": "Sitemap", "format": "boolean" },
+          "blockedAiBots": { "label": "Blocked AI Bots", "format": "array" },
+          "schemaTypes": { "label": "Schema.org", "format": "array" },
+          "visibleWordCount": { "label": "SSR Words", "format": "number" },
+          "recommendations": { "label": "Top Fixes", "format": "array" }
+        }
+      }
+    }
+  }
+}

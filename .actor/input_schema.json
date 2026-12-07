@@ -1,0 +1,23 @@
+{
+  "title": "AI Search (GEO) & llms.txt Readiness Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Websites / domains to audit",
+      "type": "array",
+      "description": "List of company or client domains/URLs to audit for AI Search (GEO/AEO), llms.txt, robots.txt AI crawler access, sitemap.xml, and Schema.org structured data.",
+      "editor": "stringList",
+      "prefill": ["https://stripe.com", "https://modelcontextprotocol.io", "https://anthropic.com"]
+    },
+    "concurrency": {
+      "title": "Concurrent domain audits",
+      "type": "integer",
+      "description": "How many domains to audit in parallel (1 to 20).",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 20
+    }
+  },
+  "required": ["domains"]
+}

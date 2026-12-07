@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Search (GEO) & llms.txt Readiness Auditor Output",
+  "description": "Structured AI Search / GEO audit per domain including aiReadinessScore (0-100), grade, GPTBot/OAI-SearchBot/ClaudeBot/PerplexityBot robots.txt allow/block status, llms.txt & llms-full.txt detection, sitemap.xml, Schema.org JSON-LD types, and prioritized fix recommendations.",
+  "properties": {
+    "audits": {
+      "type": "string",
+      "title": "Audited domains",
+      "description": "Dataset items with AI crawler access matrix, llms.txt checks, structured data signals, score (0-100), grade, and prioritized fixes.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "OUTPUT record with total, ok, failed, and average aiReadinessScore.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

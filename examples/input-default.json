@@ -1,0 +1,8 @@
+{
+  "domains": [
+    "https://stripe.com",
+    "https://modelcontextprotocol.io",
+    "https://anthropic.com"
+  ],
+  "concurrency": 8
+}
