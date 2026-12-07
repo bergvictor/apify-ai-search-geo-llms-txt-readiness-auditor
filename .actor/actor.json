@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "ai-search-geo-llms-txt-readiness-auditor",
-  "title": "AI Search (GEO) & llms.txt Readiness Auditor: GPTBot, ClaudeBot & Schema (MCP)",
+  "title": "AI Search (GEO) & llms.txt Readiness Auditor (GPTBot/MCP)",
   "description": "Fast zero-proxy AI Search & GEO (Generative Engine Optimization) website auditor for SEO agencies, SaaS teams, n8n, and MCP agents. Audits robots.txt rules for GPTBot, OAI-SearchBot, ClaudeBot & PerplexityBot, /llms.txt, sitemap.xml, Schema.org JSON-LD, and scores AI discoverability 0-100 at $0.005/domain.",
   "version": "1.0",
   "buildTag": "latest",
