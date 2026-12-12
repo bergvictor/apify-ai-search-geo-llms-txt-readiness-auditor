@@ -36,4 +36,5 @@ Fast, zero-proxy **AI Search / Generative Engine Optimization (GEO / AEO) readin
 - [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Fast DTC price, discount & stock monitor (`$1/1k`).
 - [PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown) — OCR + clean document conversion.
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
-- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Copy-paste MCP server setup & 4 importable n8n JSON templates for all 8 Actors.
+- [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
+- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Copy-paste MCP server setup & 5 importable n8n JSON templates for all 9 Actors.
