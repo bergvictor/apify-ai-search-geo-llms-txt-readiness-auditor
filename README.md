@@ -1,5 +1,8 @@
 # AI Search (GEO) & llms.txt Readiness Auditor: GPTBot, ClaudeBot & Schema (n8n / MCP)
 
+
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/I_OGT5zYicU/maxresdefault.jpg)](https://youtu.be/I_OGT5zYicU)
+> **Watch the live walkthrough:** [How to Audit AI Search (GEO), GPTBot & llms.txt Automatically (n8n + MCP Demo)](https://youtu.be/I_OGT5zYicU)
 Fast, zero-proxy **AI Search / Generative Engine Optimization (GEO / AEO) readiness auditor** for SEO agencies, growth teams, **n8n / Make workflows**, and **Model Context Protocol (MCP)** agents. Audit any website in ~1.5 seconds to see whether **ChatGPT, Perplexity, Claude, and Google AI Overviews** can crawl, parse, and cite it — priced at **`$0.005` per domain (`$5/1k`)**.
 
 ## What it audits per domain
